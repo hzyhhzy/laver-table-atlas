@@ -84,6 +84,8 @@ $$
 
 In ZFC + I3 the first-row periods are unbounded, so the machine halts. [Construction and verification](busy-beaver/q5-27/README.md) · [54 numerical transitions](busy-beaver/q5-27/transitions.txt) · [Machine file](busy-beaver/q5-27/machine.tm)
 
+The 27-state machine also runs in [vanilla Minecraft using redstone](busy-beaver/minecraft/README.en.md).
+
 ## Related results
 
 - **Row 11, column 16.** If this entry is nonzero at order $m$, then $F_{\lim(\mathrm{BMS})+1}(120)<v_2(A_m(11,16))<m$. [Finite-table Lean theorem](laver_table_lower_bounds/lower_endpoint_lean/README.md)

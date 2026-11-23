@@ -84,6 +84,8 @@ $$
 
 在 ZFC + I3 中，首行周期无界保证这台机器停机。[构造与纸面证明](busy-beaver/q5-27/proof.zh-CN.md) · [54 条数字转移](busy-beaver/q5-27/transitions.txt) · [模拟器可读原表](busy-beaver/q5-27/machine.tm) · [有界复算](busy-beaver/q5-27/verification/verify.py)
 
+这台 27 态图灵机也可以在 [Minecraft 里用原版红石运行](busy-beaver/minecraft/)。
+
 ## 相关结果
 
 - **第 11 行第 16 列。** 若第 $m$ 阶该表项非零，则 $F_{\lim(\mathrm{BMS})+1}(120)<v_2(A_m(11,16))<m$。只需该表项非零，已有 Lean 证明。[定理与假设](laver_table_lower_bounds/lower_endpoint_lean/README.zh-CN.md)

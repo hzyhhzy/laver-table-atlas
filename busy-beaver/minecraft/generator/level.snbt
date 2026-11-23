@@ -1,0 +1,35 @@
+{
+  Data: {
+    difficulty_settings: {
+      difficulty: "peaceful",
+      hardcore: 0b,
+      locked: 0b
+    },
+    Time: 464L,
+    version_history: [5023],
+    GameType: 1,
+    ServerBrands: ["vanilla"],
+    version: 19133,
+    spawn: {
+      pos: [I; 231, 57, 247],
+      pitch: 39.0f,
+      dimension: "minecraft:overworld",
+      yaw: 135.0f
+    },
+    Version: {
+      Snapshot: 0b,
+      Series: "main",
+      Id: 5023,
+      Name: "26.3"
+    },
+    LevelName: "Stone Sweep Laver 27 - Compact",
+    initialized: 1b,
+    WasModded: 0b,
+    DataVersion: 5023,
+    allowCommands: 1b,
+    DataPacks: {
+      Enabled: ["vanilla"],
+      Disabled: ["minecart_improvements", "redstone_experiments", "trade_rebalance"]
+    }
+  }
+}
