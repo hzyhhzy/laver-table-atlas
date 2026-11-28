@@ -12,7 +12,7 @@
 | 第 1 趟 | 11 | −1 | 0 | 43 |
 | 第 2 趟 | 12 | −2 | −1、0 | 45 |
 
-原程序里，$q(5)$ 是普通二元 Laver 表首行周期首次达到 32 的阶数。在抽象的双向无限纸带上，这台机器当且仅当 $q(5)$ 存在时停机，届时留下 $2^{q(5)}+3$ 个 1。从全零纸带出发，每步至多多写一个 1，由此得到停机步数的下界。存档可用来观察这段计算的有限前缀。[证明](../q5-27/proof.zh-CN.md)
+本仓库用 $q(5)$ 表示普通二元 Laver 表首行周期首次达到 32 的阶数。在抽象的双向无限纸带上，这台机器当且仅当 $q(5)$ 存在时停机，届时留下 $2^{q(5)}+3$ 个 1。从全零纸带出发，每步至多多写一个 1，由此得到停机步数的下界。存档可用来观察这段计算的有限前缀。[证明](../q5-27/proof.zh-CN.md)
 
 ## 车站如何选规则
 
@@ -47,7 +47,7 @@
 
 ## 从源码重建
 
-在完整 Atlas 仓库的 `busy-beaver/minecraft` 目录运行以下命令。需要 Python 3.10 或更新版本及 `nbtlib`。生成过程离线写出两种文件格式，不读取游戏安装目录。
+在本仓库的 `busy-beaver/minecraft` 目录运行以下命令。需要 Python 3.10 或更新版本及 `nbtlib`。生成过程离线写出两种文件格式，不读取游戏安装目录。
 
 ```sh
 python -m pip install -r generator/requirements.txt
@@ -59,7 +59,7 @@ python generator/verify.py
 
 | 想查看的部分 | 源文件 |
 | --- | --- |
-| 状态译码、规则输出火把、状态牌和初始纸带 | [model.py](generator/model.py)，读取 Atlas 的[转移表](../q5-27/transitions.txt) |
+| 状态译码、规则输出火把、状态牌和初始纸带 | [model.py](generator/model.py)，读取本仓库的[转移表](../q5-27/transitions.txt) |
 | 停靠时的活塞、供料器、车身与固定走线 | [parked-layout.txt](generator/parked-layout.txt)，每种方块状态下列出 X、Y、Z 的闭区间 |
 | 展览标题、网址和九个方块标签 | [lettering.py](generator/lettering.py) |
 | 世界与图纸的编码、出生点及虚空地形 | [formats.py](generator/formats.py) · [世界设置](generator/level.snbt) · [地形设置](generator/world-gen.snbt) |

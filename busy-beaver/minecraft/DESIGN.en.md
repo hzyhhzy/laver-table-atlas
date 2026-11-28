@@ -12,7 +12,7 @@ The machine starts in state 1 with the head at address 0 and a blank tape. The f
 | After trip 1 | 11 | −1 | 0 | 43 |
 | After trip 2 | 12 | −2 | −1, 0 | 45 |
 
-In the Atlas, $q(5)$ is the first order at which the first row of an ordinary binary Laver table has period 32. On an abstract, two-way infinite tape this machine halts exactly when $q(5)$ exists. At halt it leaves $2^{q(5)}+3$ ones. Each step can add at most one new one, giving a lower bound on the runtime from a blank tape. The Minecraft world lets you watch finite prefixes of that computation. [Proof](../q5-27/proof.md)
+In this repository, $q(5)$ denotes the first order at which the first row of an ordinary binary Laver table has period 32. On an abstract, two-way infinite tape this machine halts exactly when $q(5)$ exists. At halt it leaves $2^{q(5)}+3$ ones. Each step can add at most one new one, giving a lower bound on the runtime from a blank tape. The Minecraft world lets you watch finite prefixes of that computation. [Proof](../q5-27/proof.md)
 
 ## How the dock selects a rule
 
@@ -47,7 +47,7 @@ Load the schematic with Litematica in a Java 26.3 creative world. Paste the whol
 
 ## Build from source
 
-Run these commands from `busy-beaver/minecraft` in a checkout of the Atlas. The build requires Python 3.10 or later and `nbtlib`. Once the dependency is installed, the generator writes both formats offline and needs no game installation.
+Run these commands in the `busy-beaver/minecraft` directory of this repository. The build requires Python 3.10 or later and `nbtlib`. Once the dependency is installed, the generator writes both formats offline and needs no game installation.
 
 ```sh
 python -m pip install -r generator/requirements.txt
@@ -59,7 +59,7 @@ The output goes to `.build/`. To use a different directory, run `python generato
 
 | Part | Source |
 | --- | --- |
-| State decoder, output torches, rule signs and initial tape | [model.py](generator/model.py), reading the Atlas [transition table](../q5-27/transitions.txt) |
+| State decoder, output torches, rule signs and initial tape | [model.py](generator/model.py) reads the [transition table in this repository](../q5-27/transitions.txt) |
 | Parked pistons, feeders, chassis and fixed wiring | [parked-layout.txt](generator/parked-layout.txt), giving inclusive X, Y and Z ranges for each block state |
 | Block lettering for the title, URL and nine modules | [lettering.py](generator/lettering.py) |
 | Save and schematic encoding, spawn and void terrain | [formats.py](generator/formats.py) · [World settings](generator/level.snbt) · [Terrain settings](generator/world-gen.snbt) |

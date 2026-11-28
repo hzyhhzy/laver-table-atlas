@@ -2,7 +2,7 @@
 
 **[Download the creative world (Java 26.3)](downloads/laver-q5-27-java-26.3-world.zip) · [Download the Litematica schematic](downloads/laver-q5-27-java-26.3.litematic) · [Mechanism and build instructions](DESIGN.en.md)**
 
-This is a vanilla redstone implementation of the Atlas's 27-state, two-symbol program. Three decks of circuitry select what to write and which way to move. A piston train executes one transition per round trip. The position of a cobblestone block encodes each bit on a suspended tape. The dock generates stone for a new blank cell at each end. [Original program and proof](../q5-27/README.md)
+This vanilla redstone circuit implements the 27-state, two-symbol Turing machine described in this repository. Three decks of circuitry select what to write and which way to move. A piston train executes one transition per round trip. The position of a cobblestone block encodes each bit on a suspended tape. The dock generates stone for a new blank cell at each end. [Original program and proof](../q5-27/README.md)
 
 ![Overview of the machine with the three rule decks on the left, the shuttle equipment on the right, and the project title above.](images/overview.png)
 
