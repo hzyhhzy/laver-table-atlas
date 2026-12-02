@@ -10,6 +10,7 @@ GPT Astra obtained most of the results in this repository. The lower-bound argum
   - Under I3, writing $J_{13}(\gamma_{16})=\gamma_N$, we have $q(5)>N>F_{\varepsilon_{\lim(\mathrm{BMS})+1}}(6)$. [BMS tower and endpoint comparisons](endpoints/README.md)
   - Under I3, the 25-row BLP $P_{25}$ is realized below $J_{13}(\gamma_{16})$, giving $q(5)>2^{f(P_{25},8)}$. [25-row BLP proof](laver_table_lower_bounds/lower_endpoints/blp.md)
   - Whenever row 11, column 16 is nonzero, its 2-adic valuation exceeds $F_{\lim(\mathrm{BMS})+1}(120)$. [Finite-table theorem in Lean](laver_table_lower_bounds/lower_endpoint_lean/README.md)
+  - Under I3, the first order at which row 17 has period 16 satisfies $q(17,4)>q(q(q(5)))$. [Lean theorem](period-thresholds/row-17/Row17.lean#L251) · [Bounds for periods 16 and 32](period-thresholds/row-17/proof.md)
 
 - **Exact values in Laver tables**
 

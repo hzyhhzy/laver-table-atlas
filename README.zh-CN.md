@@ -10,6 +10,7 @@
   - 在 I3 下，写 $J_{13}(\gamma_{16})=\gamma_N$，则 $q(5)>N>F_{\varepsilon_{\lim(\mathrm{BMS})+1}}(6)$。[BMS 指数塔与端点比较](endpoints/README.zh-CN.md)
   - 在 I3 下，$J_{13}(\gamma_{16})$ 以下可实现 25 行 BLP 图案 $P_{25}$，由此得 $q(5)>2^{f(P_{25},8)}$。[25 行 BLP 证明](laver_table_lower_bounds/lower_endpoints/blp.zh-CN.md)
   - 若第 11 行第 16 列非零，其二进赋值大于 $F_{\lim(\mathrm{BMS})+1}(120)$。[有限表定理（Lean）](laver_table_lower_bounds/lower_endpoint_lean/README.zh-CN.md)
+  - 在 I3 下，第 17 行周期首次达到 16 的阶数满足 $q(17,4)>q(q(q(5)))$。[Lean 定理](period-thresholds/row-17/Row17.lean#L251) · [周期 16 和 32 的上下界（英文证明）](period-thresholds/row-17/proof.md)
 
 - **Laver 表的精确值**
 
