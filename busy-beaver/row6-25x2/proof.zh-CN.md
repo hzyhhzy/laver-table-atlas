@@ -107,7 +107,7 @@ $$
 
 ## 6. 临界点下标与可复核范围
 
-前五节只是有限算术。加入 I3 后，取 $J_1=j,\ J_{a+1}=J_a(j)$，按递增顺序枚举生成的临界点为 $\gamma_0,\gamma_1,\ldots$。有限商定理给出，临界点为 $\gamma_f$ 的项在宽 $2^f$ 的投影为零，在宽 $2^{f+1}$ 首次非零。第 6 行第 4 项对应 $J_6(J_4)$，其临界点为 $J_6(\mathrm{crit}(J_4))=J_6(\gamma_2)=J_6(\kappa_2)$，故 $E=f+1$。这一步也给出 $E$ 的存在性。[Dougherty–Jech，命题 8.2、8.3](https://arxiv.org/pdf/math/9209202#page=29)
+前五节只是有限算术。加入 I3 后，取 $J_1=j,\ J_{a+1}=J_a(j)$，按递增顺序枚举生成的临界点为 $\gamma_0,\gamma_1,\ldots$。有限商定理给出，临界点为 $\gamma_f$ 的项在宽 $2^f$ 的投影为零，在宽 $2^{f+1}$ 首次非零。第 6 行第 4 项对应 $J_6(J_4)$，其临界点为 $J_6(\operatorname{crit}J_4)=J_6(\gamma_2)=J_6(\kappa_2)$，故 $E=f+1$。这一步也给出 $E$ 的存在性。[Dougherty–Jech，命题 8.2、8.3](https://arxiv.org/pdf/math/9209202#page=29)
 
 已有的端点比较给出 $J_{13}(\gamma_{16})<J_{11}(\kappa_3)$，Dougherty 的严格比较链又给出 $J_{11}(\kappa_3)<J_6(\kappa_2)$。由 $\gamma$ 的严格递增性，$h<f$。[第一段比较的证明，第 2 节式 (4)](../../laver_table_lower_bounds/lower_endpoints/endpoints.zh-CN.md) · [Dougherty，印刷页 24](https://arxiv.org/pdf/math/9205202#page=24)
 
