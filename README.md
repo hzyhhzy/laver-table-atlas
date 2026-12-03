@@ -16,10 +16,10 @@ GPT Astra obtained most of the results in this repository. The lower-bound argum
 
   - Under I3, $J_{11}(\gamma_3)=\gamma_{2^{2048}}$. [Exact value and proof](exact-values/j11-gamma3/README.md)
 
-- **Busy Beaver bounds under I3.** $BB(s,k)$ is the maximum halting time for $s$ states and $k$ symbols. For two symbols we write $BB(s)$. Here $\operatorname{idx}(\gamma_i)=i$ and $C=\varepsilon_{\lim(\mathrm{BMS})+1}$. [Four machines and proofs](busy-beaver/README.md)
+- **Busy Beaver bounds under I3.** $BB(s,k)$ is the maximum halting time for $s$ states and $k$ symbols. For two symbols we write $BB(s)$. Here $\mathrm{idx}(\gamma_i)=i$ and $C=\varepsilon_{\lim(\mathrm{BMS})+1}$. [Four machines and proofs](busy-beaver/README.md)
 
-  - $BB(26)>q(17,5)=1+\operatorname{idx}(J_{17}(\gamma_4))\in\bigl(q^{\circ3}(16),q^{\circ3}(257)\bigr)$
-  - $BB(25)>q(6,3)>\operatorname{idx}(J_6(\gamma_2))>F_C(6)$
+  - $BB(26)>q(17,5)=1+\mathrm{idx}(J_{17}(\gamma_4))\in\bigl(q^{\circ3}(16),q^{\circ3}(257)\bigr)$
+  - $BB(25)>q(6,3)>\mathrm{idx}(J_6(\gamma_2))>F_C(6)$
   - $BB(15,3)>q(5)>F_C(6)$
   - $BB(10,4)>q(5)>F_C(6)$
 

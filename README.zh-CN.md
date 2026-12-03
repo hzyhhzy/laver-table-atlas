@@ -16,10 +16,10 @@
 
   - 在 I3 下，$J_{11}(\gamma_3)=\gamma_{2^{2048}}$。[精确值证明](exact-values/j11-gamma3/README.zh-CN.md)
 
-- **I3 下的忙碌海狸下界。** $BB(s,k)$ 表示 $s$ 态 $k$ 色机的最大停机步数，二色时简记为 $BB(s)$。这里 $\operatorname{idx}(\gamma_i)=i$，$C=\varepsilon_{\lim(\mathrm{BMS})+1}$。[四台机器及证明](busy-beaver/README.zh-CN.md)
+- **I3 下的忙碌海狸下界。** $BB(s,k)$ 表示 $s$ 态 $k$ 色机的最大停机步数，二色时简记为 $BB(s)$。这里 $\mathrm{idx}(\gamma_i)=i$，$C=\varepsilon_{\lim(\mathrm{BMS})+1}$。[四台机器及证明](busy-beaver/README.zh-CN.md)
 
-  - $BB(26)>q(17,5)=1+\operatorname{idx}(J_{17}(\gamma_4))\in\bigl(q^{\circ3}(16),q^{\circ3}(257)\bigr)$
-  - $BB(25)>q(6,3)>\operatorname{idx}(J_6(\gamma_2))>F_C(6)$
+  - $BB(26)>q(17,5)=1+\mathrm{idx}(J_{17}(\gamma_4))\in\bigl(q^{\circ3}(16),q^{\circ3}(257)\bigr)$
+  - $BB(25)>q(6,3)>\mathrm{idx}(J_6(\gamma_2))>F_C(6)$
   - $BB(15,3)>q(5)>F_C(6)$
   - $BB(10,4)>q(5)>F_C(6)$
 
