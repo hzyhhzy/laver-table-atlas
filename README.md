@@ -16,9 +16,12 @@ GPT Astra obtained most of the results in this repository. The lower-bound argum
 
   - Under I3, $J_{11}(\gamma_3)=\gamma_{2^{2048}}$. [Exact value and proof](exact-values/j11-gamma3/README.md)
 
-- **$BB(27)>q(5)$**
+- **Busy Beaver bounds under I3.** $BB(s,k)$ is the maximum halting time for $s$ states and $k$ symbols. For two symbols we write $BB(s)$. Here $\operatorname{idx}(\gamma_i)=i$ and $C=\varepsilon_{\lim(\mathrm{BMS})+1}$. [Four machines and proofs](busy-beaver/README.md)
 
-  - If $q(5)$ exists, this 27-state machine starts on a blank tape and halts with exactly $2^{q(5)}+3$ ones. [Machine and proof](busy-beaver/q5-27/README.md)
+  - $BB(26)>q(17,5)=1+\operatorname{idx}(J_{17}(\gamma_4))\in\bigl(q^{\circ3}(16),q^{\circ3}(257)\bigr)$
+  - $BB(25)>q(6,3)>\operatorname{idx}(J_6(\gamma_2))>F_C(6)$
+  - $BB(15,3)>q(5)>F_C(6)$
+  - $BB(10,4)>q(5)>F_C(6)$
 
 ## At what order does the first row reach period 32?
 
@@ -74,16 +77,6 @@ The index of the 25-row endpoint is at least $2^{f(P_{25},8)}$ for the ordinary 
 ## An exact value in row 11, column 8
 
 Under I3, $\displaystyle J_{11}(\gamma_3)=\gamma_{2^{2048}}$. Writing $11_{2.5}$ for this point's index gives $11_{2.5}=2^{2048}$. With the residue convention modulo $2^m$, **row 11, column 8 first becomes nonzero at order $2^{2048}+1$**. The equality has been verified in Lean. [Paper proof](exact-values/j11-gamma3/proof.md) · [Lean theorem](exact-values/j11-gamma3/lean/RankSteelEndpoint.lean)
-
-## A 27-state machine writes the table width on a blank tape
-
-This binary machine halts exactly when $q(5)$ exists. At halt it leaves exactly $2^{q(5)}+3$ ones. Write $\Sigma(27)$ for the maximum number of ones left at halt and $BB(27)$ for the maximum runtime. Each step increases the number of ones by at most one, so a machine starting on a blank tape takes at least as many steps as it leaves ones. Whenever $q(5)$ exists,
-
-$$
-BB(27)\ \ge\ \Sigma(27)\ \ge\ 2^{q(5)}+3\ >\ q(5).
-$$
-
-In ZFC + I3 the first-row periods are unbounded, so the machine halts. [Construction and verification](busy-beaver/q5-27/README.md) · [54 numerical transitions](busy-beaver/q5-27/transitions.txt) · [Machine file](busy-beaver/q5-27/machine.tm)
 
 ## Related results
 

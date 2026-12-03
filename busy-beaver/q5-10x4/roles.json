@@ -1,0 +1,160 @@
+{
+  "physical_colors": {
+    "0": 0,
+    "1": 3,
+    "2": 2,
+    "3": 1
+  },
+  "roles": {
+    "pop": 6,
+    "take": 6,
+    "row": 2,
+    "rightsource": 2,
+    "begin": 3,
+    "seed": 3,
+    "middle": 4,
+    "right": 4,
+    "cutend": 5,
+    "next": 5,
+    "left": 1,
+    "leftsource": 1,
+    "finish": 1,
+    "append": 7,
+    "restore": 7,
+    "seek": 8,
+    "back": 8,
+    "reset": 9,
+    "last": 10,
+    "kill": 10,
+    "HALT": 0
+  },
+  "logical": {
+    "pop": [
+      ".",
+      "3Rrow",
+      "0Rpop",
+      "."
+    ],
+    "row": [
+      "1Lseed",
+      "3Rrow",
+      "1Rnext",
+      "."
+    ],
+    "begin": [
+      "3Lleftsource",
+      "3Rbegin",
+      ".",
+      "."
+    ],
+    "seed": [
+      ".",
+      ".",
+      ".",
+      "3Lleftsource"
+    ],
+    "take": [
+      ".",
+      ".",
+      ".",
+      "1Rmiddle"
+    ],
+    "middle": [
+      "1Lcutend",
+      "3Rmiddle",
+      "1Lcutend",
+      "."
+    ],
+    "cutend": [
+      ".",
+      ".",
+      ".",
+      "2Lleft"
+    ],
+    "left": [
+      ".",
+      "3Lleftsource",
+      ".",
+      "1Lleft"
+    ],
+    "leftsource": [
+      "3Lappend",
+      ".",
+      ".",
+      "1Lleftsource"
+    ],
+    "append": [
+      "3Rright",
+      ".",
+      ".",
+      "1Lappend"
+    ],
+    "right": [
+      ".",
+      "3Rright",
+      ".",
+      "0Rrightsource"
+    ],
+    "rightsource": [
+      ".",
+      "3Rrightsource",
+      ".",
+      "1Ltake"
+    ],
+    "next": [
+      "1RHALT",
+      "0Lseek",
+      "2Lfinish",
+      "."
+    ],
+    "seek": [
+      ".",
+      "1Rreset",
+      "3Lseek",
+      "2Rback"
+    ],
+    "back": [
+      "2Rnext",
+      ".",
+      ".",
+      "2Rback"
+    ],
+    "reset": [
+      "2Rnext",
+      ".",
+      ".",
+      "3Rreset"
+    ],
+    "finish": [
+      ".",
+      ".",
+      "2Llast",
+      "."
+    ],
+    "last": [
+      ".",
+      "2Lkill",
+      "1Lrestore",
+      "2Lkill"
+    ],
+    "kill": [
+      "0Rpop",
+      "2Lkill",
+      ".",
+      "2Lkill"
+    ],
+    "restore": [
+      ".",
+      "1Lseed",
+      "1Lrestore",
+      "1Lrestore"
+    ]
+  },
+  "geometry": [
+    1,
+    1,
+    2,
+    5,
+    8
+  ]
+}

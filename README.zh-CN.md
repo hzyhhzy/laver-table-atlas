@@ -16,9 +16,12 @@
 
   - 在 I3 下，$J_{11}(\gamma_3)=\gamma_{2^{2048}}$。[精确值证明](exact-values/j11-gamma3/README.zh-CN.md)
 
-- **$BB(27)>q(5)$**
+- **I3 下的忙碌海狸下界。** $BB(s,k)$ 表示 $s$ 态 $k$ 色机的最大停机步数，二色时简记为 $BB(s)$。这里 $\operatorname{idx}(\gamma_i)=i$，$C=\varepsilon_{\lim(\mathrm{BMS})+1}$。[四台机器及证明](busy-beaver/README.zh-CN.md)
 
-  - 若 $q(5)$ 存在，这台 27 态机从空带启动，停机时恰有 $2^{q(5)}+3$ 个 1。[机器与证明](busy-beaver/q5-27/README.zh-CN.md)
+  - $BB(26)>q(17,5)=1+\operatorname{idx}(J_{17}(\gamma_4))\in\bigl(q^{\circ3}(16),q^{\circ3}(257)\bigr)$
+  - $BB(25)>q(6,3)>\operatorname{idx}(J_6(\gamma_2))>F_C(6)$
+  - $BB(15,3)>q(5)>F_C(6)$
+  - $BB(10,4)>q(5)>F_C(6)$
 
 ## 首行周期达到 32 需要多高的阶数？
 
@@ -74,16 +77,6 @@ $$
 ## 第 11 行第 8 列的精确值
 
 在 I3 下，$\displaystyle J_{11}(\gamma_3)=\gamma_{2^{2048}}$。把这个点的编号简写为 $11_{2.5}$，就有 $11_{2.5}=2^{2048}$。换成有限表的语言，采用模 $2^m$ 的编号，**第 11 行第 8 列恰在第 $2^{2048}+1$ 阶第一次非零**。这个等号已经 Lean 核验。[纸面证明](exact-values/j11-gamma3/proof.zh-CN.md) · [Lean 定理与重建方法](exact-values/j11-gamma3/README.zh-CN.md)
-
-## 一台把 $q(5)$ 写在纸带上的 27 态机
-
-这台二符号机从全零纸带启动，当且仅当 $q(5)$ 存在时停机。停机时恰有 $2^{q(5)}+3$ 个 1。记 $\Sigma(27)$ 为最多能留下的 1 数，$BB(27)$ 为最多能运行的步数。每步至多新写一个 1，因此只要 $q(5)$ 存在，就有
-
-$$
-BB(27)\ \ge\ \Sigma(27)\ \ge\ 2^{q(5)}+3\ >\ q(5).
-$$
-
-在 ZFC + I3 中，首行周期无界保证这台机器停机。[构造与纸面证明](busy-beaver/q5-27/proof.zh-CN.md) · [54 条数字转移](busy-beaver/q5-27/transitions.txt) · [模拟器可读原表](busy-beaver/q5-27/machine.tm) · [有界复算](busy-beaver/q5-27/verification/verify.py)
 
 ## 相关结果
 

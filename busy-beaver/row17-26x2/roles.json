@@ -1,0 +1,166 @@
+{
+ "geometry": [
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  16,
+  1,
+  22,
+  6,
+  [
+   0,
+   1
+  ],
+  5,
+  6
+ ],
+ "counter": [
+  1,
+  1,
+  1,
+  0,
+  0,
+  1,
+  0
+ ],
+ "states": {
+  "wipe": 2,
+  "pre0": 3,
+  "take": 3,
+  "row": 4,
+  "seed": 5,
+  "seek": 6,
+  "left": 7,
+  "kill": 8,
+  "central": 9,
+  "fill": 9,
+  "scan": 10,
+  "class": 11,
+  "shift": 12,
+  "last": 13,
+  "return": 13,
+  "back": 14,
+  "dec": 1,
+  "reset": 15,
+  "restore": 16,
+  "turn": 17,
+  "A": 18,
+  "bridge": 19,
+  "pop": 20,
+  "middle": 21,
+  "bottom": 22,
+  "copy": 23,
+  "HALT": 0,
+  "boot": 1
+ },
+ "rules": {
+  "A": [
+   "0Rpop",
+   "1Rrow"
+  ],
+  "row": [
+   "1Rdec",
+   "1Rrow"
+  ],
+  "pop": [
+   "0Rpop",
+   "0RA"
+  ],
+  "bridge": [
+   "0Rcopy",
+   "1Rbridge"
+  ],
+  "copy": [
+   "1Ltake",
+   "1Rcopy"
+  ],
+  "take": [
+   ".",
+   "1Rmiddle"
+  ],
+  "middle": [
+   "1Lreturn",
+   "0Rmiddle"
+  ],
+  "return": [
+   "0Lcentral",
+   "."
+  ],
+  "central": [
+   "1Lcentral",
+   "0Lseed"
+  ],
+  "seed": [
+   "0Lleft",
+   "1Lseed"
+  ],
+  "left": [
+   "1Rbridge",
+   "1Lleft"
+  ],
+  "scan": [
+   "0Rbottom",
+   "0Lseek"
+  ],
+  "seek": [
+   "1Lshift",
+   "1Lseek"
+  ],
+  "shift": [
+   "0Rback",
+   "1Rreset"
+  ],
+  "back": [
+   "1Rscan",
+   "1Rback"
+  ],
+  "reset": [
+   "1Rscan",
+   "0Rreset"
+  ],
+  "bottom": [
+   "0RHALT",
+   "1Lturn"
+  ],
+  "turn": [
+   "0Llast",
+   "."
+  ],
+  "last": [
+   ".",
+   "0Lclass"
+  ],
+  "class": [
+   "0Lwipe",
+   "1Lrestore"
+  ],
+  "wipe": [
+   "0Lwipe",
+   "0Lkill"
+  ],
+  "kill": [
+   "0Rpop",
+   "0Lkill"
+  ],
+  "restore": [
+   "1Lfill",
+   "1Lrestore"
+  ],
+  "fill": [
+   "1Lfill",
+   "0Lseed"
+  ],
+  "dec": [
+   "1Rpre0",
+   "0Rscan"
+  ],
+  "pre0": [
+   ".",
+   "."
+  ]
+ }
+}

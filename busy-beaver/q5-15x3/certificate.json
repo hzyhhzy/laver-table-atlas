@@ -1,0 +1,71 @@
+{
+  "table": "transitions.txt",
+  "alphabet": 3,
+  "working_states": 15,
+  "roles": {
+    "restore": 2,
+    "back": 3,
+    "right": 3,
+    "wipe": 4,
+    "last": 4,
+    "rightsource": 5,
+    "trim": 5,
+    "pop": 6,
+    "row": 7,
+    "left": 8,
+    "take": 9,
+    "next": 10,
+    "kill": 11,
+    "finish": 1,
+    "begin": 1,
+    "cutend": 12,
+    "seed": 12,
+    "append": 13,
+    "seek": 13,
+    "reset": 14,
+    "middle": 15,
+    "start": 1
+  },
+  "word": 2,
+  "separator": 1,
+  "copy": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1
+  ],
+  "counter": {
+    "scheme": "tail",
+    "background": 1,
+    "marker": 0,
+    "fresh": 2,
+    "guard": 2,
+    "extra": 2
+  },
+  "windows": [
+    {
+      "input": "0212",
+      "exit": 9,
+      "head": 2,
+      "output": "1112",
+      "steps": 2
+    },
+    {
+      "input": "0221",
+      "exit": 1,
+      "head": 2,
+      "output": "1122",
+      "steps": 8
+    },
+    {
+      "input": "0222",
+      "exit": 13,
+      "head": 0,
+      "output": "2222",
+      "steps": 12
+    }
+  ]
+}
