@@ -40,4 +40,4 @@ The six endpoints in the left column decrease strictly. The right column gives t
 
 [Supporting calculations](notes/README.md)
 
-[Back to the atlas](../README.md)
+[Repository home](../README.md)

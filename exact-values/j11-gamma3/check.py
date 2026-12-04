@@ -47,7 +47,7 @@ def check_archive(manifest):
     fresh_log = manifest["atlas_rebuild"]
     data = (ROOT / "verification" / fresh_log["log"]).read_bytes().replace(b"\r\n", b"\n")
     if hashlib.sha256(data).hexdigest() != fresh_log["sha256_lf"]:
-        raise ValueError("The Atlas source rebuild log differs from its recorded hash")
+        raise ValueError("The source rebuild log differs from its recorded hash")
     check_replays(data.decode("utf-8"), [*manifest["steel_modules"], *expected])
 
 
@@ -125,7 +125,7 @@ def main():
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     check_archive(manifest)
     print(f"PASS: {len(manifest['modules'])} endpoint sources and their original receipts, plus the "
-          f"{len(manifest['steel_modules']) + len(manifest['modules'])}-module Atlas replay and final axioms.",
+          f"{len(manifest['steel_modules']) + len(manifest['modules'])}-module source replay and final axioms.",
           flush=True)
     if args.rebuild:
         if not args.lean_bin or not args.mathlib or (args.part in ("all", "steel") and not args.upstream):

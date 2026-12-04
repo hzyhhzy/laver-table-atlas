@@ -1,4 +1,4 @@
-# Laver 表图谱 · [English](README.md)
+# [Laver 表研究结果](https://github.com/hzyhhzy/laver-table-results) · [English](README.md)
 
 本仓库的大部分结果由 GPT Astra 完成。下界证明的思路借鉴了 `@test_alpha0` 提出的 Basic Laver Pattern（BLP），见[《Notes on Laver Tables》](https://arxiv.org/abs/2501.06733)。
 
@@ -11,6 +11,8 @@
   - 在 I3 下，$J_{13}(\gamma_{16})$ 以下可实现 25 行 BLP 图案 $P_{25}$，由此得 $q(5)>2^{f(P_{25},8)}$。[25 行 BLP 证明](laver_table_lower_bounds/lower_endpoints/blp.zh-CN.md)
   - 若第 11 行第 16 列非零，其二进赋值大于 $F_{\lim(\mathrm{BMS})+1}(120)$。[有限表定理（Lean）](laver_table_lower_bounds/lower_endpoint_lean/README.zh-CN.md)
   - 在 I3 下，第 17 行周期首次达到 16 的阶数满足 $q(17,4)>q(q(q(5)))$。[Lean 定理](period-thresholds/row-17/Row17.lean#L251) · [周期 16 和 32 的上下界（英文证明）](period-thresholds/row-17/proof.md)
+
+- **全二阶算术 $Z_2$ 不能证明 Laver 表的首行周期无界。** [证明与 Lean 形式化](first-row-unprovability/README.zh-CN.md)
 
 - **Laver 表的精确值**
 
@@ -32,6 +34,15 @@ $$
 $$
 
 **无需 I3，已经 Lean 核验。** $q(5)$ 是普通二元 Laver 表的首行周期第一次达到 32 的阶数，第 $m$ 阶表有 $2^m$ 个元素。$F$ 是 FGH（fast-growing hierarchy，快速增长层级），$\lim(\mathrm{BMS})$ 是 BMS（Bashicu matrix system）的极限。为便于形式化，这里只取了一个极弱的下界。在 I3 下已经证明的更大下界见下文。[有限表陈述与证明导读](q5/README.zh-CN.md) · [Lean 定理](laver_table_lower_bounds/lean/LaverLowerBounds/OriginalBMSBound.lean)
+
+## 为什么 $Z_2$ 不能证明 Laver 表的首行周期无界
+
+1. Bashicu 矩阵（BMS）是大数研究（googology）中的经典序数记号，由 BashicuHyudora 首创，约在 2018 年由他和 koteitan 等人定型。它的强度极高，人们长期猜想其极限就是 $Z_2$ 的证明论序数。[BMS 的发展经过](https://googology.fandom.com/wiki/User_blog:P%E9%80%B2%E5%A4%A7%E5%A5%BD%E3%81%8Dbot/Summary_on_historical_background_of_BMS)
+2. `@test_alpha0` 提出 Basic Laver Pattern（BLP），给出了 Laver 表的下界。[《Notes on Laver Tables》](https://arxiv.org/abs/2501.06733)
+3. `@test_alpha0` 和许多大数研究者很早就看出 BLP 能超出 BMS。本仓库收录的证明把这一直觉严格化，给出了 BMS 极限之上的指数塔下界，也说明了如何用有限表周期限制 BMS 的下降长度。[BLP 指数塔下界](laver_table_lower_bounds/01-blp-tower.zh-CN.md) · [有限表估计](first-row-unprovability/lean/UniformBMS.lean#L631)
+4. Adam P. Goucher 在 Rachel Hunter 的 BMS 良序证明基础上，证明了 $\lim(\mathrm{BMS})=\mathrm{PTO}(Z_2)$。[Goucher 在 MathOverflow 的回答](https://mathoverflow.net/questions/518288/is-the-order-type-of-the-bashicu-matrix-system-the-proof-theoretic-ordinal-of-z#answers) · [Hunter 的论文](https://arxiv.org/abs/2307.04606)
+
+这些结果合在一起，说明 $Z_2$ 不能证明 Laver 表的首行周期无界。[详细证明（英文）](first-row-unprovability/proof.md)
 
 ## BMS 给 $q(5)$ 的下界极为宽松，远在首行周期达到 32 之前，端点 $J_{13}(\gamma_{16})$ 就已容纳远超 BMS 的结构
 
@@ -83,4 +94,4 @@ $$
 - **第 11 行第 16 列。** 若第 $m$ 阶该表项非零，则 $F_{\lim(\mathrm{BMS})+1}(120)<v_2(A_m(11,16))<m$。只需该表项非零，已有 Lean 证明。[定理与假设](laver_table_lower_bounds/lower_endpoint_lean/README.zh-CN.md)
 - **更大输入和基础引理。** 纸面证明还给出 $\lim(\mathrm{BMS})+\omega+1$ 层级上的大输入下界，以及从固定指标的 BMS 展开次数到增长函数值的比较。[动态 BMS 证明](laver_table_lower_bounds/02-bms-feedback.zh-CN.md) · [固定指标引理](laver_table_lower_bounds/common/bms-fixed-index.zh-CN.md)
 
-下界论文与原有 Lean 工程取自序数记号仓库的同一个版本。本图谱收录了论文、较小端点 PDF 及辅助底稿的中英两版。[下界资料总目录](laver_table_lower_bounds/README.zh-CN.md) · [较小端点 PDF](laver_table_lower_bounds/lower_endpoints/README.zh-CN.md) · [来源版本](https://github.com/hzyhhzy/column-ordinal-notations-hzy/tree/dd652aea4ac52d901b22eeff83b4196f9e5f6312/laver_table_lower_bounds)
+下界论文与原有 Lean 工程取自序数记号仓库的同一个版本。本仓库收录了论文、较小端点 PDF 及辅助底稿的中英两版。[下界资料总目录](laver_table_lower_bounds/README.zh-CN.md) · [较小端点 PDF](laver_table_lower_bounds/lower_endpoints/README.zh-CN.md) · [来源版本](https://github.com/hzyhhzy/column-ordinal-notations-hzy/tree/dd652aea4ac52d901b22eeff83b4196f9e5f6312/laver_table_lower_bounds)

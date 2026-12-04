@@ -6,7 +6,7 @@
 python -B tools/validate.py
 ~~~
 
-核验记录对应本版文件。发布清单列出原始语言的 Markdown 文稿。图谱调整上游页面的排版或链接时，清单同时保存本版和来源版本的摘要。另一份来源清单仍逐字节固定收录的 100 个原始文件。[核验记录](validation.json) · [发布清单](PUBLICATION_MANIFEST.json) · [原始文件](SOURCE_MANIFEST.json)
+核验记录对应本版文件。发布清单列出原始语言的 Markdown 文稿。对排版或链接有改动的页面，清单同时保存本版和来源版本的摘要。另一份来源清单仍逐字节固定收录的 100 个原始文件。[核验记录](validation.json) · [发布清单](PUBLICATION_MANIFEST.json) · [原始文件](SOURCE_MANIFEST.json)
 
 程序通过时，已经完成下列检查。
 

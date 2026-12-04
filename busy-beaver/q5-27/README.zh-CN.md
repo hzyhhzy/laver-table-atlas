@@ -20,4 +20,4 @@ python -B verification/verify.py
 
 程序逐条核对文稿、数字表和模拟器表的 54 条指令，复验由 32 个源状态合并到 27 个工作状态的证书，再检查算术递推与纸带操作。真正从空带出发的前两个核查点在第 300 步和第 2,630 步。单独置入 $w=3$ 的测试布局时，机器在 126,983 步后停机，带上恰有 11 个 1。[核查程序](verification/verify.py) · [合并前的机器](verification/source-machine.json) · [合并证书](verification/state-groups.json) · [复算记录](verification/result.json)
 
-[返回图谱](../../README.zh-CN.md)
+[返回仓库首页](../../README.zh-CN.md)

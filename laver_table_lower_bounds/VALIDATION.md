@@ -4,7 +4,7 @@ Run from this directory:
 
     python -B tools/validate.py
 
-The validation record covers the files in this edition. The publication manifest records the original-language Markdown inventory. When the Atlas changes the layout or links of an upstream page, it records both the Atlas digest and the digest at the source revision. The separate source manifest still pins each of the 100 collected sources byte for byte. [Validation record](validation.json) · [Publication manifest](PUBLICATION_MANIFEST.json) · [Original source files](SOURCE_MANIFEST.json)
+The validation record covers the files in this edition. The publication manifest records the original-language Markdown inventory. For pages whose layout or links differ, the manifest records a digest for this edition and one for the source revision. The separate source manifest still pins each of the 100 collected sources byte for byte. [Validation record](validation.json) · [Publication manifest](PUBLICATION_MANIFEST.json) · [Original source files](SOURCE_MANIFEST.json)
 
 A passing run checks the following.
 

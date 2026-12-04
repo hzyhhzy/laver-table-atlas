@@ -3,7 +3,7 @@ import RankSteelEndpoint
 import LaverLowerBounds.HigherConstants
 
 /-! A lower bound for row 17 from a nontrivial elementary self-embedding of a rank.
-The finite-table statements and the rank interpretation are imported from the Atlas. -/
+The finite-table statements and the rank interpretation are imported from the modules above. -/
 
 set_option autoImplicit false
 universe u

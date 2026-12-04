@@ -1,4 +1,4 @@
-# Laver Table Atlas · [中文版](README.zh-CN.md)
+# [Laver Table Results](https://github.com/hzyhhzy/laver-table-results) · [中文版](README.zh-CN.md)
 
 GPT Astra obtained most of the results in this repository. The lower-bound arguments draw on the Basic Laver Pattern (BLP) construction that `@test_alpha0` introduced in [*Notes on Laver Tables*](https://arxiv.org/abs/2501.06733).
 
@@ -11,6 +11,8 @@ GPT Astra obtained most of the results in this repository. The lower-bound argum
   - Under I3, the 25-row BLP $P_{25}$ is realized below $J_{13}(\gamma_{16})$, giving $q(5)>2^{f(P_{25},8)}$. [25-row BLP proof](laver_table_lower_bounds/lower_endpoints/blp.md)
   - Whenever row 11, column 16 is nonzero, its 2-adic valuation exceeds $F_{\lim(\mathrm{BMS})+1}(120)$. [Finite-table theorem in Lean](laver_table_lower_bounds/lower_endpoint_lean/README.md)
   - Under I3, the first order at which row 17 has period 16 satisfies $q(17,4)>q(q(q(5)))$. [Lean theorem](period-thresholds/row-17/Row17.lean#L251) · [Bounds for periods 16 and 32](period-thresholds/row-17/proof.md)
+
+- **Full second-order arithmetic $Z_2$ cannot prove that the first-row periods of Laver tables are unbounded.** [Proof and Lean formalization](first-row-unprovability/README.md)
 
 - **Exact values in Laver tables**
 
@@ -32,6 +34,15 @@ $$
 $$
 
 **Lean-checked, without I3.** Here $q(5)$ is the first order at which the first row of an ordinary binary Laver table reaches period 32. The table of order $m$ has $2^m$ elements. The function $F$ denotes the FGH (fast-growing hierarchy), and $\lim(\mathrm{BMS})$ is the limit of BMS (Bashicu matrix system). We chose this very weak bound for ease of formalization. Stronger bounds proved under I3 appear below. [Final theorem](laver_table_lower_bounds/lean/LaverLowerBounds/OriginalBMSBound.lean) · [Conventions and verification](laver_table_lower_bounds/lean/README.md)
+
+## Why $Z_2$ cannot prove that the first-row periods are unbounded
+
+1. The Bashicu Matrix System (BMS) is a classic ordinal notation in googology. BashicuHyudora created it, and its present rules took shape around 2018 with contributions from koteitan and other googologists. Its extraordinary strength led to a longstanding conjecture that its limit is the proof-theoretic ordinal of $Z_2$. [History of BMS](https://googology.fandom.com/wiki/User_blog:P%E9%80%B2%E5%A4%A7%E5%A5%BD%E3%81%8Dbot/Summary_on_historical_background_of_BMS)
+2. `@test_alpha0` introduced Basic Laver Patterns (BLP) to obtain lower bounds for Laver tables. [*Notes on Laver Tables*](https://arxiv.org/abs/2501.06733)
+3. `@test_alpha0` and other googologists recognized that BLP reaches beyond BMS. The proofs collected here establish tower bounds above the BMS limit and show how finite-table periods bound BMS descent lengths. [BLP tower bound](laver_table_lower_bounds/01-blp-tower.md) · [Finite-table estimate](first-row-unprovability/lean/UniformBMS.lean#L631)
+4. Adam P. Goucher proved that $\lim(\mathrm{BMS})=\mathrm{PTO}(Z_2)$, building on Rachel Hunter’s proof that BMS is well-ordered. [Goucher’s MathOverflow answer](https://mathoverflow.net/questions/518288/is-the-order-type-of-the-bashicu-matrix-system-the-proof-theoretic-ordinal-of-z#answers) · [Hunter’s paper](https://arxiv.org/abs/2307.04606)
+
+Together these results show that $Z_2$ cannot prove that the first-row periods of Laver tables are unbounded. [Detailed proof](first-row-unprovability/proof.md)
 
 ## BMS gives an extremely loose lower bound for $q(5)$. Long before the first row reaches period 32, $J_{13}(\gamma_{16})$ already supports growth far beyond BMS.
 
@@ -83,4 +94,4 @@ Under I3, $\displaystyle J_{11}(\gamma_3)=\gamma_{2^{2048}}$. Writing $11_{2.5}$
 - **Row 11, column 16.** If this entry is nonzero at order $m$, then $F_{\lim(\mathrm{BMS})+1}(120)<v_2(A_m(11,16))<m$. [Finite-table Lean theorem](laver_table_lower_bounds/lower_endpoint_lean/README.md)
 - **Larger inputs and supporting lemmas.** The paper proofs also cover large inputs at level $\lim(\mathrm{BMS})+\omega+1$ and lower bounds on the number of fixed-index BMS expansions. [Dynamic BMS proof](laver_table_lower_bounds/02-bms-feedback.md) · [Fixed-index lemma](laver_table_lower_bounds/common/bms-fixed-index.md)
 
-The lower-bound papers and original Lean projects come from one revision of the ordinal-notations repository. The Atlas includes English and Chinese editions of the papers, the smaller-endpoint PDFs and the supporting notes. [Collection index](laver_table_lower_bounds/README.md) · [Smaller-endpoint PDFs](laver_table_lower_bounds/lower_endpoints/README.md) · [Source revision](https://github.com/hzyhhzy/column-ordinal-notations-hzy/tree/dd652aea4ac52d901b22eeff83b4196f9e5f6312/laver_table_lower_bounds)
+The lower-bound papers and original Lean projects come from one revision of the ordinal-notations repository. This repository contains English and Chinese editions of the papers, the smaller-endpoint PDFs and the supporting notes. [Collection index](laver_table_lower_bounds/README.md) · [Smaller-endpoint PDFs](laver_table_lower_bounds/lower_endpoints/README.md) · [Source revision](https://github.com/hzyhhzy/column-ordinal-notations-hzy/tree/dd652aea4ac52d901b22eeff83b4196f9e5f6312/laver_table_lower_bounds)

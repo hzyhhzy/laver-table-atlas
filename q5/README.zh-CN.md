@@ -21,6 +21,6 @@ $F$ 是 FGH（fast-growing hierarchy，快速增长层级），$\lim(\mathrm{BMS
 
 Lean 的结论是存在一个自然数 $y$，有一棵依照上述规则算出 $y$ 的有限求值树，且 $y<m$。证明先在 BMS 的父表坐标中从周期条件取得这棵树和严格上界，再利用逐步展开的等价性，将求值换回原数值 BM4。求值的唯一性保证所有这样的树算出同一个 $y$。整个推导只用普通有限表族的定义方程及周期假设。[有限表中的求值与上界](../laver_table_lower_bounds/lean/LaverLowerBounds/FiniteFGHBound.lean) · [两种坐标的求值等价](../laver_table_lower_bounds/lean/LaverLowerBounds/NumericFGH.lean)
 
-该结果在 Lean 4.33.1 的通常基础下核验。最终三个定理的传递公理清单均为 `propext`、`Classical.choice` 和 `Quot.sound`。周期阈值的存在是首页命题的前提。迁入本图谱后，重新编译了全部 152 个模块，统一换行后的编译日志与原记录逐字相同。[源码与公理清单](../laver_table_lower_bounds/lean/verification/VERIFICATION.json) · [完整日志](../laver_table_lower_bounds/lean/verification/build.txt) · [重建方法](../laver_table_lower_bounds/lean/README.zh-CN.md)
+该结果在 Lean 4.33.1 的通常基础下核验。最终三个定理的传递公理清单均为 `propext`、`Classical.choice` 和 `Quot.sound`。周期阈值的存在是首页命题的前提。迁入本仓库后，重新编译了全部 152 个模块，统一换行后的编译日志与原记录逐字相同。[源码与公理清单](../laver_table_lower_bounds/lean/verification/VERIFICATION.json) · [完整日志](../laver_table_lower_bounds/lean/verification/build.txt) · [重建方法](../laver_table_lower_bounds/lean/README.zh-CN.md)
 
 [返回首页](../README.zh-CN.md)

@@ -20,4 +20,4 @@ python -B verification/verify.py
 
 The check matches all 54 instructions in the paper to both table files and verifies the state merges against the archived 32-state source. It then tests the arithmetic and tape routines on bounded inputs. Starting from the blank tape reproduces checkpoints at steps 300 and 2,630. From the test configuration $w=3$, the machine halts after 126,983 steps with exactly 11 ones. [Check program](verification/verify.py) · [Source machine](verification/source-machine.json) · [Merge certificate](verification/state-groups.json) · [Recorded results](verification/result.json)
 
-[Back to the atlas](../../README.md)
+[Repository home](../../README.md)

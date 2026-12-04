@@ -19,6 +19,6 @@ $F$ denotes the FGH (fast-growing hierarchy), and $\lim(\mathrm{BMS})$ is the li
 
 Lean produces a natural number $y$ and a finite evaluation tree for it, with $y<m$. The proof obtains the tree and the strict bound in BMS parent coordinates from the period hypothesis. Stepwise equivalence of the expansions then transports the evaluation to the original numerical BM4 rule. Uniqueness shows that every such tree gives the same $y$. The argument uses the defining equations of the finite-table family and the stated period hypothesis. [The finite-table bound](../laver_table_lower_bounds/lean/LaverLowerBounds/FiniteFGHBound.lean) · [Equivalence of the evaluations](../laver_table_lower_bounds/lean/LaverLowerBounds/NumericFGH.lean)
 
-All 152 modules were rebuilt in Lean 4.33.1 in the Atlas directory. The resulting log agrees with the original after newline normalization. The three final theorems use only `propext`, `Classical.choice` and `Quot.sound`. [Verification record](../laver_table_lower_bounds/lean/verification/VERIFICATION.json) · [Build log](../laver_table_lower_bounds/lean/verification/build.txt) · [Rebuild instructions](../laver_table_lower_bounds/lean/README.md)
+All 152 modules were rebuilt from this repository with Lean 4.33.1. The resulting log agrees with the original after newline normalization. The three final theorems use only `propext`, `Classical.choice` and `Quot.sound`. [Verification record](../laver_table_lower_bounds/lean/verification/VERIFICATION.json) · [Build log](../laver_table_lower_bounds/lean/verification/build.txt) · [Rebuild instructions](../laver_table_lower_bounds/lean/README.md)
 
-[Back to the atlas](../README.md)
+[Repository home](../README.md)

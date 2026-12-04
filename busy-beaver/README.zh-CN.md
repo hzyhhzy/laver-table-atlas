@@ -36,7 +36,7 @@ $$
 
 最内层输入 16 和 **257** 分别来自临界点下标 15 和 256 加一。端点下标 $q(17,5)-1$ 也严格落在同一区间，因为它至少等于 $q(17,4)$。这一行的 Lean 定理覆盖其中较弱的 $q(q(q(5)))<q(17,4)$。[完整纸面证明](../period-thresholds/row-17/proof.md) · [Lean 定理](../period-thresholds/row-17/Row17.lean#L251)
 
-**25 态二色。** 令 $C=\varepsilon_{\lim(\mathrm{BMS})+1}$，$F$ 采用图谱 BMS 指数塔证明的基本列。将已有的端点比较换成表阶，得到
+**25 态二色。** 令 $C=\varepsilon_{\lim(\mathrm{BMS})+1}$，$F$ 采用 BMS 指数塔证明中的基本列。将已有的端点比较换成表阶，得到
 
 $$
 BB(25)>q(6,3)>q(11,5)>q(13,17)>F_C(6)+1.
@@ -44,7 +44,7 @@ $$
 
 BMS 下界给出 $q(13,17)-1>F_C(6)$。将临界点下标换成表阶，右端相应加一。[Dougherty，印刷页 24](https://arxiv.org/pdf/math/9205202#page=24) · [较小端点比较](../laver_table_lower_bounds/lower_endpoints/endpoints.zh-CN.md) · [BMS 指数塔下界](../laver_table_lower_bounds/lower_endpoints/bms.zh-CN.md)
 
-**15 态三色与 10 态四色。** 两台机器都检测 $q(5)$，并有 $BB(15,3)>q(5)$ 和 $BB(10,4)>q(5)$。在 I3 下有 $q(5)>q(13,17)$，所以两台都超过同一个 $F_C(6)$。只假设 $q(5)$ 存在时，仓库另有经 Lean 核验的 $q(5)>F_{\lim(\mathrm{BMS})+\omega+1}(3)$。[I3 下的端点链](../endpoints/README.zh-CN.md) · [只用有限表的条件下界](../q5/README.zh-CN.md)
+**15 态三色与 10 态四色。** 两台机器都检测 $q(5)$，并有 $BB(15,3)>q(5)$ 和 $BB(10,4)>q(5)$。在 I3 下有 $q(5)>q(13,17)$，所以两台都超过同一个 $F_C(6)$。只要 $q(5)$ 存在，经 Lean 形式化的有限表证明就给出 $q(5)>F_{\lim(\mathrm{BMS})+\omega+1}(3)$。[I3 下的端点链](../endpoints/README.zh-CN.md) · [只用有限表的条件下界](../q5/README.zh-CN.md)
 
 ## 如何读表与复核
 
@@ -65,4 +65,4 @@ python -B verify_all.py
 | 15 态三色 | $N=12,24$ | 290、2,553 |
 | 10 态四色 | $N=16,32$ | 676、5,265 |
 
-较早的 27 态二色机构造给出了有限表递推和第 5 行检测首行阈值的详细推导。这两个引理也用于本目录的构造。[27 态机和公共算术引理](q5-27/proof.zh-CN.md) · [返回图谱](../README.zh-CN.md)
+较早的 27 态二色机构造给出了有限表递推和第 5 行检测首行阈值的详细推导。这两个引理也用于本目录的构造。[27 态机和公共算术引理](q5-27/proof.zh-CN.md) · [返回仓库首页](../README.zh-CN.md)

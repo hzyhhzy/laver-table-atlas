@@ -14,7 +14,7 @@ The table $A_m$ has $2^m$ elements, represented by residues modulo $2^m$. Projec
 - The 103 local modules consist of 100 core modules and three final Steel modules. The final declarations report only `propext`, `Classical.choice` and `Quot.sound`. [Core replay](verification/check-20261118-core-final.log) · [Final replay](verification/check-20261118-complete-endpoint.log)
 - The paper includes six appendices. The accompanying bounded check tests the bit blocks and the order-lift calculations on small tables. [Program](checks/first_four_period_audit_20261118.py) · [Results](checks/first_four_period_audit_20261118.json)
 
-In the Atlas source build, two proofs in the upstream `SetLanguage` module retain their subtype quantifiers by using `simp [-Subtype.forall, Fin.snoc]`. All 62 adapted dependencies and all 103 local modules were rebuilt and replayed by the kernel. The local part of the new log matches the two original transcripts after newline normalization. The manifest also records the upstream hash from before the change. [Complete source rebuild](verification/atlas-rebuild.log) · [Source adaptation](prepare_steel.py) · [Hashes](verification/sources.json)
+In this repository’s source build, two proofs in the upstream `SetLanguage` module retain their subtype quantifiers by using `simp [-Subtype.forall, Fin.snoc]`. All 62 adapted dependencies and all 103 local modules were rebuilt and replayed by the kernel. The local part of the new log matches the two original transcripts after newline normalization. The manifest also records the upstream hash from before the change. [Complete source rebuild](verification/atlas-rebuild.log) · [Source adaptation](prepare_steel.py) · [Hashes](verification/sources.json)
 
 ## Reproduce the checks
 
@@ -37,4 +37,4 @@ The same command can be split into independent first stages. `--part steel` chec
 
 [Supporting calculations](notes/README.md)
 
-[Back to the atlas](../../README.md)
+[Repository home](../../README.md)

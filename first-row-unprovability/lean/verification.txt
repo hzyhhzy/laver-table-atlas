@@ -1,0 +1,26 @@
+First-row period unprovability in full second-order arithmetic
+Verified on 2026-12-04 with local copies of the pinned dependencies.
+mathlib eba3d887fc52c98627f4b81507c0efc3096e91b9
+
+Full-build source SHA-256 8c128d67fcb0c5e8c56c46a8cabf8a064b8ece804b2c224cf01d8bf6e1d47f47
+After a provenance-comment edit in BM4Shared.lean, recompiling that module reproduced the original .olean byte for byte (SHA-256 e1fdf98dbd0da715a257dc5a56a81d7ad12b176a1a20d2fa8ff74ff02041904b).
+
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+BMS compiler fd800eccc0d345f9d23dddbe86781d92c0de86b0; archive SHA-256 7e03bfafe7119c1bcaab0e44d834a728fc14741c9e0fcee27ed9ccad4ca411be
+Proof source SHA-256 99c9b8e9fa1db37ecbc4addeceeb53ad340b7049aa01bbf011c19823a229ede4
+Building 338 proof modules, 3 single-threaded workers
+
+'LaverZ2.Z2_not_prove_first_row_periods_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaverZ2.Z2_not_prove_first_row_nonzero_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaverZ2.Z2_not_prove_first_row_periods_strictly_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaverZ2.PeriodCertificate.literal_standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying OrdinaryPeriodUnprovable
+replaying DiagonalObstruction
+replaying PeriodCertificate
+replaying SubtableExistence
+replaying TableSyntax
+replaying Residues
+replaying FiniteSearch
+replaying SearchLanguage
+Verified OrdinaryPeriodUnprovable and replayed 8 modules.

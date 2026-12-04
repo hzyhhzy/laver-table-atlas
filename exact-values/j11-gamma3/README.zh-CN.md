@@ -25,7 +25,7 @@ $$
 python -B check.py
 ```
 
-如需重新编译，使用 Lean **4.33.1**，先编译 本图谱中的共享有限表工程。另需用同一版 Lean 构建的 Mathlib，含 `Mathlib.SetTheory.ZFC.VonNeumann` 及其依赖。Mathlib 源码取提交 `eba3d887fc52c98627f4b81507c0efc3096e91b9`。Steel 源码从 FrenzyMath/LaverTable 的提交 `1f5ee8c0f6dee8fe25f8971371ff6533dca0a707` 读取。[共享工程](../../laver_table_lower_bounds/lean/README.zh-CN.md) · [Mathlib 源码](https://github.com/leanprover-community/mathlib4/tree/eba3d887fc52c98627f4b81507c0efc3096e91b9) · [上游 Steel 定理](https://github.com/frenzymath/LaverTable/blob/1f5ee8c0f6dee8fe25f8971371ff6533dca0a707/LaverTables/Algebra/Steel.lean)
+如需重新编译，使用 Lean **4.33.1**，先编译本仓库的共享有限表工程。另需用同一版 Lean 构建的 Mathlib，含 `Mathlib.SetTheory.ZFC.VonNeumann` 及其依赖。Mathlib 源码取提交 `eba3d887fc52c98627f4b81507c0efc3096e91b9`。Steel 源码从 FrenzyMath/LaverTable 的提交 `1f5ee8c0f6dee8fe25f8971371ff6533dca0a707` 读取。[共享工程](../../laver_table_lower_bounds/lean/README.zh-CN.md) · [Mathlib 源码](https://github.com/leanprover-community/mathlib4/tree/eba3d887fc52c98627f4b81507c0efc3096e91b9) · [上游 Steel 定理](https://github.com/frenzymath/LaverTable/blob/1f5ee8c0f6dee8fe25f8971371ff6533dca0a707/LaverTables/Algebra/Steel.lean)
 
 ```sh
 python -B ../../laver_table_lower_bounds/lean/build.py --lean-bin /path/to/lean/bin

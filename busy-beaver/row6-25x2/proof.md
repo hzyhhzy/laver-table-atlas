@@ -46,4 +46,4 @@ Eleven instructions from blank leave ones precisely at $-2,\ldots,2$, with state
 
 On zero the spare becomes the new active run. The restart handoff leaves $w'=D-1=N-6$, so $N'=2N$. Every genuine operand has a nonempty block beyond it. When a positive root result $x$ scans the last spare, state 3 reads blank beyond its right separator and halts. The tape retains $x-1$ active ones, two guards and one marker. This gives $x+2=2^E+2$. The first two complete root configurations from blank occur at steps 352 and 2,929. [Bounded verifier](verify.py)
 
-Under I3, $E=1+\operatorname{idx}(J_6(\gamma_2))$ and $J_6(\gamma_2)>J_{11}(\kappa_3)>J_{13}(\gamma_{16})$. Thus this smaller state count still exceeds the BMS tower bound in the Atlas. [Endpoint and BMS comparisons](../README.md) · [Dougherty, printed p. 24](https://arxiv.org/pdf/math/9205202#page=24)
+Under I3, $E=1+\operatorname{idx}(J_6(\gamma_2))$ and $J_6(\gamma_2)>J_{11}(\kappa_3)>J_{13}(\gamma_{16})$. Thus this smaller state count still exceeds the BMS tower bound proved in this repository. [Endpoint and BMS comparisons](../README.md) · [Dougherty, printed p. 24](https://arxiv.org/pdf/math/9205202#page=24)

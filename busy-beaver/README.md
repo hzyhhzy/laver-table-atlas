@@ -36,7 +36,7 @@ $$
 
 Adding one to critical-point indices 15 and 256 gives the innermost inputs 16 and **257**. The endpoint index $q(17,5)-1$ also lies strictly inside the interval, since it is at least $q(17,4)$. The Lean theorem for row 17 covers the weaker lower comparison $q(q(q(5)))<q(17,4)$. [Full paper proof](../period-thresholds/row-17/proof.md) · [Lean theorem](../period-thresholds/row-17/Row17.lean#L251)
 
-**25 states, two symbols.** Set $C=\varepsilon_{\lim(\mathrm{BMS})+1}$ and take $F$ with the fundamental sequences in the Atlas BMS tower proof. Converting the endpoint comparisons to table orders gives
+**25 states, two symbols.** Set $C=\varepsilon_{\lim(\mathrm{BMS})+1}$ and take $F$ with the fundamental sequences in the BMS tower proof. Converting the endpoint comparisons to table orders gives
 
 $$
 BB(25)>q(6,3)>q(11,5)>q(13,17)>F_C(6)+1.
@@ -44,7 +44,7 @@ $$
 
 The BMS estimate gives $q(13,17)-1>F_C(6)$. Converting this critical-point index to a table order accounts for the added one on the right. [Dougherty, printed p. 24](https://arxiv.org/pdf/math/9205202#page=24) · [Endpoint comparison](../laver_table_lower_bounds/lower_endpoints/endpoints.md) · [BMS tower bound](../laver_table_lower_bounds/lower_endpoints/bms.md)
 
-**15 states, three symbols and 10 states, four symbols.** Both machines detect $q(5)$, so $BB(15,3)>q(5)$ and $BB(10,4)>q(5)$. Under I3, $q(5)>q(13,17)$, so both exceed the same $F_C(6)$. Assuming only that $q(5)$ exists, the Atlas also gives the Lean-checked bound $q(5)>F_{\lim(\mathrm{BMS})+\omega+1}(3)$. [Endpoint chain under I3](../endpoints/README.md) · [Conditional finite-table bound](../q5/README.md)
+**15 states, three symbols and 10 states, four symbols.** Both machines detect $q(5)$, so $BB(15,3)>q(5)$ and $BB(10,4)>q(5)$. Under I3, $q(5)>q(13,17)$, so both exceed the same $F_C(6)$. If $q(5)$ exists, the finite-table proof formalized in Lean gives $q(5)>F_{\lim(\mathrm{BMS})+\omega+1}(3)$. [Endpoint chain under I3](../endpoints/README.md) · [Conditional finite-table bound](../q5/README.md)
 
 ## Reading the tables and reproducing the checks
 
@@ -65,4 +65,4 @@ The standard-library verifier checks all four tables in sequence. It validates e
 | 15 states, three symbols | $N=12,24$ | 290 and 2,553 |
 | 10 states, four symbols | $N=16,32$ | 676 and 5,265 |
 
-The earlier 27-state binary construction supplies the finite-table recursion and the proof that row 5 detects the first-row threshold used here. [27-state machine and shared arithmetic lemmas](q5-27/proof.md) · [Atlas home](../README.md)
+The earlier 27-state binary construction supplies the finite-table recursion and the proof that row 5 detects the first-row threshold used here. [27-state machine and shared arithmetic lemmas](q5-27/proof.md) · [Repository home](../README.md)
